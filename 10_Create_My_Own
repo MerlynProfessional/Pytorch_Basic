@@ -1,0 +1,37 @@
+import torch 
+import torch.nn as nn
+import torch.nn.functional as F
+
+class Database (nn.Module) :
+    def __init__(self, size):
+        super().__init__()
+        self.w = nn.Embedding(size, size)
+
+    def forward(self, x):
+        return self.w(x)
+
+model=Database(7)
+opt = torch.optim.SGD(model.parameters(), lr=1.8)
+
+xs =torch.tensor([0,1,2,3,4,5,6])
+ys= torch.tensor([1,2,3,4,5,6,0])
+
+for i in range(50):
+    guess = model(xs)
+    loss =F.cross_entropy(guess, ys)
+    opt.zero_grad()
+    loss.backward()
+    opt.step()
+    if i%10 == 0:
+        print("step : ", i , "loss : ", round(loss.item(),3))
+
+days =["monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"]
+model_eval = model(xs).argmax(dim=1)
+for i in range(len(days)):
+    print( " after " , days[i], " comes ", days [model_eval[i].item()])
+
+a=0
+for i in range(len(days)):
+    print( days[a])
+     a=model_eval[a].argmax(dim=1).item()
+print()
