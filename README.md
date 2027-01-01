@@ -31,12 +31,12 @@ You need Python 3.12 and PyTorch. In PowerShell:
 ```powershell
 py -m pip install torch
 cd "D:\Github\LLM\PyTorch-Basics"
-py 6_embedding.py
+py 9_embedding.py
 ```
 
 - `py -m pip install torch` installs PyTorch. You only do this once.
 - `cd` moves into the project folder.
-- `py 6_embedding.py` runs the file. Change the name to run another file.
+- `py 9_embedding.py` runs the file. Change the name to run another file.
 
 ## The final program
 
