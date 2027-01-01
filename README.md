@@ -1,6 +1,11 @@
 # Basic_Pytorch
 
+<<<<<<< HEAD
 Nine small Python files that teach PyTorch from zero. They start with plain Python classes and end with a tiny model that learns which letter comes next.
+=======
+Six small Python files that teach PyTorch from zero. They start with plain Python classes and end with a tiny model that learns which letter comes next.
+<img width="1344" height="1458" alt="image" src="https://github.com/user-attachments/assets/1d0991ba-1afa-4fc0-b0d0-9cb00884705a" />
+>>>>>>> 059cf2a878e19b300620fa0852d4848ddee9441f
 
 ## Concept: a model is numbers that learn
 
@@ -17,6 +22,7 @@ The data never changes. Only the weights change.
 
 | File | What it teaches |
 | --- | --- |
+<<<<<<< HEAD
 | `1_excercise.py` | Class, `__init__`, parent and child, `super()` |
 | `2_excercise.py` | What a tensor is, and where its numbers come from |
 | `3_excercise.py` | Guess, loss, gradient, and one training step by hand |
@@ -26,6 +32,14 @@ The data never changes. Only the weights change.
 | `7_excercise.py` | Training that model with an optimizer |
 | `8_excercise.py` | A table of weights, softmax and cross-entropy |
 | `9_excercise.py` | The final program: the next-letter model |
+=======
+| `1_classes.py` | Class, `__init__`, parent and child, `super()` |
+| `2_tensors.py` | What a tensor is, and where its numbers come from |
+| `3_training.py` | Guess, loss, gradient, and one training step by hand |
+| `4_loop.py` | The training loop by hand, with one example and then four |
+| `6_module.py` | The same loop with `nn.Module` and an optimizer |
+| `9_embedding.py` | A table of weights, softmax, cross-entropy, and the next-letter model |
+>>>>>>> 059cf2a878e19b300620fa0852d4848ddee9441f
 
 ## How to run
 
@@ -33,13 +47,22 @@ You need Python 3.12 and PyTorch. In PowerShell:
 
 ```powershell
 py -m pip install torch
+<<<<<<< HEAD
 cd "D:\Github\LLM\Basic_Pytorch"
 py 9_excercise.py
+=======
+cd "D:\Github\LLM\PyTorch-Basics"
+py 9_embedding.py
+>>>>>>> 059cf2a878e19b300620fa0852d4848ddee9441f
 ```
 
 - `py -m pip install torch` installs PyTorch. You only do this once.
 - `cd` moves into the project folder.
+<<<<<<< HEAD
 - `py 9_excercise.py` runs the file. Change the name to run another file.
+=======
+- `py 9_embedding.py` runs the file. Change the name to run another file.
+>>>>>>> 059cf2a878e19b300620fa0852d4848ddee9441f
 
 ## The final program
 

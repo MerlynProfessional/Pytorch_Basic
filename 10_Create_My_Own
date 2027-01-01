@@ -32,6 +32,8 @@ for i in range(len(days)):
 
 a=0
 for i in range(len(days)):
-    print( days[a])
-     a=model_eval[a].argmax(dim=1).item()
-print()
+    if i == len(days)-1:
+        print( days[a])
+        break
+    print( days[a], end =", ")
+    a=model_eval[a].item()
