@@ -21,8 +21,8 @@ The data never changes. Only the weights change.
 | `2_tensors.py` | What a tensor is, and where its numbers come from |
 | `3_training.py` | Guess, loss, gradient, and one training step by hand |
 | `4_loop.py` | The training loop by hand, with one example and then four |
-| `5_module.py` | The same loop with `nn.Module` and an optimizer |
-| `6_embedding.py` | A table of weights, softmax, cross-entropy, and the next-letter model |
+| `6_module.py` | The same loop with `nn.Module` and an optimizer |
+| `9_embedding.py` | A table of weights, softmax, cross-entropy, and the next-letter model |
 
 ## How to run
 
