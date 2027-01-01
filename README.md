@@ -1,6 +1,7 @@
 # PyTorch-Basics
 
 Six small Python files that teach PyTorch from zero. They start with plain Python classes and end with a tiny model that learns which letter comes next.
+<img width="1344" height="1458" alt="image" src="https://github.com/user-attachments/assets/1d0991ba-1afa-4fc0-b0d0-9cb00884705a" />
 
 ## Concept: a model is numbers that learn
 
